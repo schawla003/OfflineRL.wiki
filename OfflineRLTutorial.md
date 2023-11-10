@@ -8,3 +8,24 @@ Despite a long history of research in Reinforcement Learning (RL), real life app
 
 ## Authors: Abdelkader Baggag and Sanjay Chawla
 ## Qatar Computing Research Institute, HBKU
+
+### Application Motivation
+1.  Traffic-Signal Control (TSC)
+2. Sepsis Management
+
+### Markov Decision Process (MDP)
+1. Definition
+2. TSC as an MDP
+
+### Planning vs. Learning
+1. Value Iteration
+2. Q-Learning
+
+### Challenges of Offline RL
+1. Concrete example of overestimation
+
+### Principle of Pessimism 
+1. Fundamental Inequality of Pessimism
+
+
+
