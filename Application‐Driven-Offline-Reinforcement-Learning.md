@@ -1,1 +1,26 @@
 This is the wiki for the Offline RL tutorial to be presented at IEEE ICDM 2023
+
+# Application-Driven Offline Reinforcement Learning
+
+## Abstract:
+
+Despite a long history of research in Reinforcement Learning (RL), real life applications of RL are few and limited. Few exceptions include AlphaGO, the use of RL for creating a GO game agent that beat the world champion and now the use of RL for fine-tuning large language models. Bandits which can be considered as one-state and one-step RL algorithms have been successfully applied to create
+personalized content including web advertising. The limited success of RL is attributed to the fact that RL models are trained in a
+simulated environment and are unable to generalize to realistic environments. This is often know as the sim-to-reality gap. A relatively new strand of research, offline RL, has emerged to address the sim-to-reality gap by leveraging historical data as
+opposed to either using data generated in an online fashion or even in an off-policy
+setting. In offline (or batch) reinforcement learning, the objective is to learn a near-optimal
+policy directly from historical data without interacting with a real environment or a
+simulator. The key technical challenge in offline RL is to manage Out of Distribution (OOD) actions that an agent infers from the data without receiving feedback
+from the environment. The principle of pessimism in the face of uncertainty has
+been used to design algorithms to penalize OOD actions that may receive high
+rewards due to spurious correlations present in the data.
+The objective of this tutorial is to provide the attendees with an understanding of the
+different offline RL challenges, particularly in the context of deep reinforcement
+learning methods. We present recent solution techniques that have been proposed
+in the literature to mitigate these challenges, along with recent applications, in
+traffic light optimization and healthcare (sepsis). This tutorial is presented through
+the lens of optimization, modern approximation, with a linear algebra formalism
+for a better generalization.
+
+## Authors: Abdelkader Baggag and Sanjay Chawla
+## Qatar Computing Research Institute, HBKU
