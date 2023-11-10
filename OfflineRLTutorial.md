@@ -18,9 +18,7 @@ The objective of this tutorial is to provide the attendees with an understanding
 different offline RL challenges, particularly in the context of deep reinforcement
 learning methods. We present recent solution techniques that have been proposed
 in the literature to mitigate these challenges, along with recent applications, in
-traffic light optimization and healthcare (sepsis). This tutorial is presented through
-the lens of optimization, modern approximation, with a linear algebra formalism
-for a better generalization.
+traffic light optimization and healthcare (sepsis). 
 
 ## Authors: Abdelkader Baggag and Sanjay Chawla
 ## Qatar Computing Research Institute, HBKU
