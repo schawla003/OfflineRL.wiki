@@ -11,6 +11,10 @@ Despite a long history of research in Reinforcement Learning (RL), real life app
 
 ### Application Motivation
 1.  Traffic-Signal Control (TSC)
+
+
+
+
 2. Sepsis Management
 
 ### Markov Decision Process (MDP)
