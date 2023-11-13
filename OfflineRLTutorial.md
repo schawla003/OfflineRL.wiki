@@ -15,11 +15,15 @@ Despite a long history of research in Reinforcement Learning (RL), real life app
 
 ### Markov Decision Process (MDP)
 1. Definition
+
+A MDP $M$ is a tuple $M =<S,A,R,\gamma>$ 
 2. TSC as an MDP
 
 ### Planning vs. Learning
 1. Value Iteration
 2. Q-Learning
+
+### Why Offline RL
 
 ### Challenges of Offline RL
 1. Concrete example of overestimation
