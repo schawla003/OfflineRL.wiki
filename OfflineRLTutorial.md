@@ -35,7 +35,7 @@ A MDP $\cal{M}$ is a tuple $\cal{M} = (\cal{S}, \cal{A}, R, P,\gamma)$ where $\c
 - There is a difference between “out of sample” and “out of distribution” performance
 - “Out of sample” we often mean not part of the training data but a sample from the same distribution - this is the situation in supervised learning
 - Out of distribution (OOD), is a distribution different from the training distribution
-- Recall we are not interested in ￼ but a new distribution ￼ such that ￼
+- Recall we are not interested in $\hat{pi}_{\beta}(a|s)$ but a new distribution $\hat{\pi)(a|s)$ ￼ such that ￼
 - How do we deal with the setting when ￼ is low but ￼ is high
 
 
