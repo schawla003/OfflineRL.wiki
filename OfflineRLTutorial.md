@@ -13,14 +13,12 @@ Despite a long history of research in Reinforcement Learning (RL), real life app
 1.  Traffic-Signal Control (TSC)
 
 
-
-
 2. Sepsis Management
 
 ### Markov Decision Process (MDP)
 1. Definition
 
-A MDP $M$ is a tuple $M =(S,A,R,P,\gamma)$ where $S$ is the state space, $A$ is the action space, $R$ is the reward function and $P$ is the reward function
+A MDP $\cal{M}$ is a tuple $\cal{M} = (\cal{S}, \cal{A}, R, P,\gamma)$ where $\cal{S}$ is the state space, $\cal{A}$ is the action space, $R$ is the reward function and $P$ is the dynamics.
 
 2. TSC as an MDP
 
