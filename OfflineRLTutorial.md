@@ -16,7 +16,8 @@ Despite a long history of research in Reinforcement Learning (RL), real life app
 ### Markov Decision Process (MDP)
 1. Definition
 
-A MDP $M$ is a tuple $M =<S,A,R,\gamma>$ 
+A MDP $M$ is a tuple $M =(S,A,R,P,\gamma)$ where $S$ is the state space, $A$ is the action space, $R$ is the reward function and $P$ is the reward function
+
 2. TSC as an MDP
 
 ### Planning vs. Learning
