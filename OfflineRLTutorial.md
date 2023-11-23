@@ -1,4 +1,6 @@
-This is the wiki for the Offline RL tutorial to be presented at IEEE ICDM 2023
+This is the wiki for the Offline RL tutorial to be presented at IEEE ICDM 2023.
+
+IEEE ICDM 2023, 23rd IEEE International Conference on Data Mining, December 1-4, 2023  Shanghai, China
 
 # Application-Driven Offline Reinforcement Learning
 
